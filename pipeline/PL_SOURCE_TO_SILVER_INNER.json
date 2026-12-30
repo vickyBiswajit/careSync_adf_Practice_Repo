@@ -200,7 +200,7 @@
 				}
 			},
 			{
-				"name": "Update failed status",
+				"name": "Update passed status",
 				"type": "Script",
 				"dependsOn": [
 					{
